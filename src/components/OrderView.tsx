@@ -30,7 +30,7 @@ export function OrderView({ items, stage, onAddMore, onCancel, onCheckout }: Ord
   )
 
   return (
-    <main className="mx-auto max-w-5xl px-4 py-6 lg:px-6 lg:py-8">
+    <main className="mx-auto max-w-5xl px-4 py-6 pb-28 lg:px-6 lg:py-8 lg:pb-8">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between"><div><p className="text-sm font-bold text-chili-500">{t('order.badge')}</p><h1 className="mt-1 text-3xl font-extrabold text-charcoal-900">{t('order.title')}</h1></div><Button variant="outline" onClick={onAddMore}><Plus size={17} />{t('order.add_more')}</Button></div>
       <div className="mt-6 grid gap-5 lg:grid-cols-5">
         <section className="rounded-3xl bg-charcoal-900 p-5 text-white shadow-card lg:col-span-2">
