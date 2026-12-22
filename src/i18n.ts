@@ -169,6 +169,13 @@ const resources = {
           served: { label: '菜品已上桌', note: '请趁热享用' },
         },
       },
+      reset_confirm: {
+        title: '确定要重置演示吗？',
+        body: '桌台、购物车、订单和服务记录会被清空，语言和老人模式会保留。',
+        hint: '重置后需要重新选择桌台。',
+        cancel: '取消',
+        ok: '确认重置',
+      },
       console: {
         title: '演示控制台',
         desc: '无需等待真实时间，快速切换顾客端与门店履约状态。',
@@ -406,6 +413,13 @@ const resources = {
           cooking: { label: 'Cooking', note: '~8–12 minutes' },
           served: { label: 'Served', note: 'Enjoy while hot' },
         },
+      },
+      reset_confirm: {
+        title: 'Reset the demo?',
+        body: 'Tables, cart, orders and service records will be cleared. Language and elderly mode will be kept.',
+        hint: 'You will need to pick a table again.',
+        cancel: 'Cancel',
+        ok: 'Reset Demo',
       },
       console: {
         title: 'Demo Console',
